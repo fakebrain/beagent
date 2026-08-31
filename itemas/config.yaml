@@ -1,0 +1,28 @@
+ollama:
+  url: "http://localhost:11434"
+  model: "qwen3.5:9b"
+  temperature: 0.15
+  num_predict: 4096
+  timeout_seconds: 120
+  max_retries: 3
+
+chunking:
+  min_chars: 200
+  max_chars: 4000
+  target_chars: 1500
+
+output:
+  always_docx: true
+  generate_pdf: true
+  xlsx_if_items_gt: 25
+  xlsx_if_stages_gt: 5
+  xlsx_if_roles_gt: 3
+
+paths:
+  input_dir: "./input"
+  output_dir: "./output"
+  logs_dir: "./logs"
+  rates_file: "./rates.json"
+
+team:
+  default_size: 3
