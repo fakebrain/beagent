@@ -1,0 +1,15 @@
+{
+  "rates": [
+    {"role": "backend_dev",       "label": "Backend-разработчик",  "rate_rub": 25000},
+    {"role": "frontend_dev",      "label": "Frontend-разработчик", "rate_rub": 23000},
+    {"role": "mobile_dev",        "label": "Mobile-разработчик",   "rate_rub": 27000},
+    {"role": "devops_engineer",   "label": "DevOps-инженер",       "rate_rub": 30000},
+    {"role": "ui_ux_designer",    "label": "UI/UX дизайнер",       "rate_rub": 20000},
+    {"role": "qa_engineer",       "label": "QA-инженер",           "rate_rub": 18000},
+    {"role": "analyst",           "label": "Системный аналитик",   "rate_rub": 22000},
+    {"role": "pm",                "label": "Project Manager",      "rate_rub": 28000},
+    {"role": "architect",         "label": "Solution Architect",   "rate_rub": 35000},
+    {"role": "data_engineer",     "label": "Data Engineer",        "rate_rub": 28000},
+    {"role": "security_engineer", "label": "Security-инженер",     "rate_rub": 32000}
+  ]
+}
